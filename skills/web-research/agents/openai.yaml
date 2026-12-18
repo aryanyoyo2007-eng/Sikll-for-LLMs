@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Research"
+  short_description: "Search public pages and cite verified sources"
+  default_prompt: "Use $web-research to find the latest Python release and cite the official announcement."
